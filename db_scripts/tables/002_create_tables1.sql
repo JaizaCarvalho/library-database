@@ -32,7 +32,7 @@ CREATE TABLE publishers (
 CREATE TABLE books (
     id INT AUTO_INCREMENT,
     title VARCHAR(150) NOT NULL,
-    isbn VARCHAR(20) NOT NULL,
+    isbn VARCHAR(17) NOT NULL,
     year_publication INT,
     quantity_total INT NOT NULL,
     quantity_available INT NOT NULL,
@@ -101,7 +101,10 @@ CREATE TABLE loans (
         ON UPDATE CASCADE,
 
     CONSTRAINT chk_loans_dates
-     CHECK (date_return IS NULL OR date_return >= date_loan)
+     CHECK (date_return IS NULL OR date_return >= date_loan),
+    
+    CONSTRAINT chk_status_loans 
+    CHECK (status IN ('Ativo','Devolvido','Atrasado'))
 );
 
 
@@ -109,7 +112,7 @@ CREATE TABLE loans_books (
     id INT AUTO_INCREMENT,
     id_book INT NOT NULL,
     id_loan INT NOT NULL,
-    quantity INT NOT NULL,
+    quantity INT NOT NULL COMMENT "Quantidade de exemplares desse livro que estão associados a esse emprestimo",
 
     CONSTRAINT pk_loans_books
         PRIMARY KEY (id),
