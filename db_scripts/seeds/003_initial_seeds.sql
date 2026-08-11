@@ -446,56 +446,45 @@ INSERT INTO books_authors (
 VALUES
 
     -- J. K. Rowling → vários livros
-
     (1, 1, 1),
     (2, 1, 2),
     (3, 1, 3),
 
     -- Stephen King → vários livros
-
     (4, 2, 4),
     (5, 2, 5),
 
     -- Agatha Christie → vários livros
-
     (6, 3, 7),
     (7, 3, 8),
 
     -- Alexandre Raposo → vários livros
-
     (8, 4, 6),
     (9, 4, 18),
 
     -- George Orwell → vários livros
-
     (10, 5, 9),
     (11, 5, 10),
 
     -- Machado de Assis → vários livros
-
     (12, 6, 11),
     (13, 6, 12),
 
     -- Clarice Lispector
-
     (14, 7, 13),
-=
-    -- Robert C. Martin
 
+    -- Robert C. Martin
     (15, 8, 14),
 
     -- J. R. R. Tolkien → vários livros
-
     (16, 9, 15),
     (17, 9, 16),
 
     -- Neil Gaiman → vários livros
-
     (18, 10, 17),
     (19, 10, 18),
 
     -- LIVROS COM VÁRIOS AUTORES
-
 
     -- Livro 6 possui Alexandre Raposo + Neil Gaiman
     (20, 10, 6),
